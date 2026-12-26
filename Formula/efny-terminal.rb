@@ -5,23 +5,23 @@ class EfnyTerminal < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/escapefromny/terminal/releases/download/v0.1.0/efny-terminal-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2ff3ce25cfe5106392d5eefc943adf10705fcf92fe62b9af707a1a5fecaa1c2a"
+      url "https://github.com/escapefromny/terminal/releases/download/v0.1.1/efny-terminal-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "398b09e5b7123120f704fd4bda24604f66907e49e09d90d8f6f24899e37537c3"
     end
     on_intel do
-      url "https://github.com/escapefromny/terminal/releases/download/v0.1.0/efny-terminal-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b2ffa9f53b5d10816003aaafa35909fad92fb7ec49fc11f974ed835f16d7b866"
+      url "https://github.com/escapefromny/terminal/releases/download/v0.1.1/efny-terminal-0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "15013831c8227733395c35aa5fc13a0e764d43b4d0c4168863dfec47082dd5d6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/escapefromny/terminal/releases/download/v0.1.0/efny-terminal-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "02ea45d6f18aee6b71a27751225fd3bd58702246a12b4545c1f2914d2fbd04df"
+      url "https://github.com/escapefromny/terminal/releases/download/v0.1.1/efny-terminal-0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c430c7d4c537a4a1465a9d68470072d8f2d31dc0970b0f45301e802fad3268c1"
     end
     on_intel do
-      url "https://github.com/escapefromny/terminal/releases/download/v0.1.0/efny-terminal-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a4f9ec960ce64277bc3104924dea6f5dc9746362464432fd266cc7d01472af85"
+      url "https://github.com/escapefromny/terminal/releases/download/v0.1.1/efny-terminal-0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c82cff51f6c560789c263ef29fb14e1bb995fa773e78888477ea13620cb2c402"
     end
   end
 
