@@ -14,7 +14,8 @@ brew trust escapefromny/tap
 macOS (`.app` bundle in `/Applications` plus `efny-terminal` on `PATH`):
 
 ```sh
-brew install --cask --no-quarantine escapefromny/tap/efny-terminal
+brew install --cask escapefromny/tap/efny-terminal
+xattr -dr com.apple.quarantine "/Applications/EFNY Terminal.app"
 ```
 
 Linux or macOS CLI binary:
@@ -23,4 +24,4 @@ Linux or macOS CLI binary:
 brew install escapefromny/tap/efny-terminal
 ```
 
-(The `--no-quarantine` flag avoids macOS Gatekeeper blocking the ad-hoc signed app bundle until Apple notarization is in place. If you ran without it, clear quarantine with `xattr -dr com.apple.quarantine "/Applications/EFNY Terminal.app"`.)
+(The `xattr` step clears macOS Gatekeeper quarantine on the ad-hoc signed app bundle until Apple notarization is in place.)

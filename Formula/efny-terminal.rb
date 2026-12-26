@@ -39,7 +39,7 @@ class EfnyTerminal < Formula
     if OS.mac?
       <<~EOS
         This formula installs the CLI binary only. For the macOS .app bundle in /Applications:
-          brew install --cask --no-quarantine escapefromny/tap/efny-terminal
+          brew install --cask escapefromny/tap/efny-terminal
       EOS
     else
       <<~EOS
